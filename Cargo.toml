@@ -1,0 +1,9 @@
+[package]
+name = "my_parser_kma_stasko_group_2"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "My new crate for educational purposes"
+
+[dependencies]
+peg = "0.8.5"
